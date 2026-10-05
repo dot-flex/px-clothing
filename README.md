@@ -1,4 +1,4 @@
-# PX Clothing
+# PX Clothing inspired by NoPixel
 
 **Clothing, Tattoos & Character Appearance for FiveM**
 
