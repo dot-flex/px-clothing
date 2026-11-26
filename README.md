@@ -1,6 +1,6 @@
 # PX Clothing inspired by NoPixel
 
-**Clothing, Tattoos & Character Appearance for FiveM**
+**Clothing, Tattoos & Character Appearance for FiveM  -  No future updates.**
 
 ![FiveM](https://img.shields.io/badge/FiveM-PX_Clothing-00bcd4?style=flat-square)
 ![Frameworks](https://img.shields.io/badge/frameworks-ESX_%7C_QBCore_%7C_QBox-44cc11?style=flat-square)
